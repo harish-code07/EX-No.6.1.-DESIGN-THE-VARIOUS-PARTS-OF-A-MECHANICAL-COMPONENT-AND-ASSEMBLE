@@ -25,28 +25,40 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
-
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
-
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
-
 ## INPUT: 
+### Step 1: Sketch the base plate
 
+Click Create Sketch and select the XY (top) plane. Use the Line tool to draw the closed outline of the base plate. Press D for Sketch Dimension and lock the lengths and angles of each side, then click Finish Sketch.
+
+### Step 2: Extrude the base plate
+
+Press E (Extrude) on the outline, enter the plate thickness and set the Operation to New Body. Save the plate as the first component (part1).
+
+### Step 3: Sketch the holes and the slot
+
+Click Create Sketch on the top face of the plate. Use Center Diameter Circle to draw the Ø6 mm holes at the required positions and dimension each one. Draw the slot with the Slot tool and dimension it.
+
+PAGE 2
+### Step 4: Cut the holes and create the link part
+
+Press E, select the circles and the slot, and set the Operation to Cut through the plate. Then create a new component (part2) for the link: sketch a bar with a circular eye at each end, with a smaller hole inside each eye, and extrude it.
+
+### Step 5: Create the arm parts
+
+Create a new component for each remaining part (part3 to part5). Sketch the arm profile, press E, select the profiles, enter a Distance of 10 mm and set the Operation to New Body.
+
+### Step 6: Place and copy the gear components
+
+Use Move/Copy (M) with Move Object set to Components. Select a component, tick Create Copy and move it to its position on the plate, so that the two gears mesh with each other. Repeat for the other parts that are needed more than once.
+
+### Step 7: Rotate the copied arms into position
+
+Select the copied arm component, then use Move/Copy to enter the rotation values (X Angle 180 deg and Z Angle 60 deg) so that the arm sits at the correct angle on the opposite side. Click OK.
+
+PAGE 3
+### Step 8: Check the assembly
+
+Use the Joint tool where parts need to be held in position, then rotate the view and check that the gears mesh and that all links and arms line up with the pins and holes.
 #### LINKAGE
 ![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
 
