@@ -43,7 +43,6 @@ Press E (Extrude) on the outline, enter the plate thickness and set the Operatio
 Click Create Sketch on the top face of the plate. Use Center Diameter Circle to draw the Ø6 mm holes at the required positions and dimension each one. Draw the slot with the Slot tool and dimension it.
 <img width="1478" height="781" alt="WhatsApp Image 2026-12-03 at 6 24 18 PM (1)" src="https://github.com/user-attachments/assets/c24ecad8-a4ea-47ae-8503-f7993ad005cc" />
 
-PAGE 2
 ### Step 4: Cut the holes and create the link part
 
 Press E, select the circles and the slot, and set the Operation to Cut through the plate. Then create a new component (part2) for the link: sketch a bar with a circular eye at each end, with a smaller hole inside each eye, and extrude it.
@@ -68,7 +67,6 @@ Select the copied arm component, then use Move/Copy to enter the rotation values
 <img width="1487" height="777" alt="WhatsApp Image 2026-12-03 at 6 24 19 PM (1)" src="https://github.com/user-attachments/assets/2150396c-ceb2-4394-ab84-ea38d2410a6b" />
 
 
-PAGE 3
 ### Step 8: Check the assembly
 
 Use the Joint tool where parts need to be held in position, then rotate the view and check that the gears mesh and that all links and arms line up with the pins and holes.
